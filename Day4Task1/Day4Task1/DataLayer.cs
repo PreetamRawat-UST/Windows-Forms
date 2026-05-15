@@ -1,0 +1,123 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Data.SqlClient;
+using System.Text;
+using System.Data;
+
+
+namespace Day4Task1
+
+{
+    class DataLayer
+    {
+ 
+        static string connectionString = "Server=localhost;Database=demo;User Id=preetam;Password=password;";
+
+        // INSERT
+        public static void SaveItem(string name, int qty, DateTime expiryDate)
+        {
+            using (SqlConnection con = new SqlConnection(connectionString))
+            {
+               
+
+                string query = "INSERT INTO Inventory (ItemName, Quantity, ExpiryDate) VALUES (@name, @qty, @exp)";
+                SqlCommand cmd = new SqlCommand(query, con);
+
+                cmd.Parameters.AddWithValue("@name", name);
+                cmd.Parameters.AddWithValue("@qty", qty); 
+                cmd.Parameters.AddWithValue("@exp", expiryDate);
+                
+                con.Open();
+                cmd.ExecuteNonQuery();
+                con.Close();
+            }
+        }
+
+        // READ    
+        public static DataTable GetItems()
+        {
+
+            DataTable dt = new DataTable(); // Creates a table structure (rows + columns)
+
+            using (SqlConnection con = new SqlConnection(connectionString))
+            {
+                con.Open();
+
+                string query = "SELECT ItemName, Quantity, ExpiryDate FROM Inventory";
+
+                // SqlDataAdapter fetches data and fills DataTable
+                SqlDataAdapter adapter = new SqlDataAdapter(query, con);
+                con.Close();
+                adapter.Fill(dt); // fills data into table
+            }
+
+            return dt;
+
+        }
+
+        // STOCK IN 
+        public static  void IncreaseItemCount(string name, int qty){
+
+
+            using (SqlConnection con = new SqlConnection(connectionString))
+            {
+                string query = "UPDATE Inventory SET Quantity = Quantity + @qty WHERE ItemName = @name";
+
+                SqlCommand cmd = new SqlCommand(query, con);
+                cmd.Parameters.AddWithValue("@qty", qty);
+                cmd.Parameters.AddWithValue("@name", name);
+
+                con.Open();
+                cmd.ExecuteNonQuery();
+                con.Close();
+            }
+
+        }
+
+        // STOCK OUT
+        public static void DecreaseItemCount(string name, int qty)
+        {
+
+            
+            using (SqlConnection con = new SqlConnection(connectionString))
+            {
+                string query = "UPDATE Inventory SET Quantity = Quantity - @qty WHERE ItemName = @name";
+
+                SqlCommand cmd = new SqlCommand(query, con);
+                cmd.Parameters.AddWithValue("@qty", qty);
+                cmd.Parameters.AddWithValue("@name", name);
+
+                con.Open();
+                cmd.ExecuteNonQuery();
+                con.Close();
+            }
+
+        }
+
+        // ITEM COUNT
+        public static int GetItemQuantity(string name)
+        {
+            using (SqlConnection con = new SqlConnection(connectionString))
+            {
+                string query = "SELECT Quantity FROM Inventory WHERE ItemName = @name";
+
+                SqlCommand cmd = new SqlCommand(query, con);
+                cmd.Parameters.AddWithValue("@name", name);
+
+                con.Open();
+                object result = cmd.ExecuteScalar();               //ExecuteScaler is used when only 1 value is returned
+                con.Close();
+                return result == null ? 0 : Convert.ToInt32(result);
+                
+            }
+        }
+
+
+
+
+    }
+
+
+ }
+

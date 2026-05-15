@@ -1,0 +1,7 @@
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\bin\Release\InventoryApp.exe
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\bin\Release\InventoryApp.pdb
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\obj\x86\Release\InventoryApp.Form1.resources
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\obj\x86\Release\InventoryApp.Properties.Resources.resources
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\obj\x86\Release\InventoryApp.csproj.GenerateResource.Cache
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\obj\x86\Release\InventoryApp.exe
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\obj\x86\Release\InventoryApp.pdb

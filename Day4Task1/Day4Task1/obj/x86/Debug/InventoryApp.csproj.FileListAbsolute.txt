@@ -1,0 +1,15 @@
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\bin\Debug\InventoryApp.exe
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\bin\Debug\InventoryApp.pdb
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\obj\x86\Debug\InventoryApp.Form1.resources
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\obj\x86\Debug\InventoryApp.Properties.Resources.resources
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\obj\x86\Debug\InventoryApp.csproj.GenerateResource.Cache
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\obj\x86\Debug\InventoryApp.exe
+C:\Users\309919\AppData\Local\Temporary Projects\InventoryApp\obj\x86\Debug\InventoryApp.pdb
+C:\Users\309919\Documents\Visual Studio 2010\Projects\InventoryApp\InventoryApp\obj\x86\Debug\InventoryApp.exe
+C:\Users\309919\Documents\Visual Studio 2010\Projects\InventoryApp\InventoryApp\obj\x86\Debug\InventoryApp.pdb
+C:\Users\309919\documents\visual studio 2010\Projects\InventoryApp\InventoryApp\bin\Debug\InventoryApp.exe
+C:\Users\309919\documents\visual studio 2010\Projects\InventoryApp\InventoryApp\bin\Debug\InventoryApp.pdb
+C:\Users\309919\documents\visual studio 2010\Projects\InventoryApp\InventoryApp\obj\x86\Debug\InventoryApp.csprojResolveAssemblyReference.cache
+C:\Users\309919\documents\visual studio 2010\Projects\InventoryApp\InventoryApp\obj\x86\Debug\InventoryApp.Form1.resources
+C:\Users\309919\documents\visual studio 2010\Projects\InventoryApp\InventoryApp\obj\x86\Debug\InventoryApp.Properties.Resources.resources
+C:\Users\309919\documents\visual studio 2010\Projects\InventoryApp\InventoryApp\obj\x86\Debug\InventoryApp.csproj.GenerateResource.Cache

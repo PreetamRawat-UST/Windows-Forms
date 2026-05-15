@@ -1,0 +1,8 @@
+C:\Users\309919\Documents\Visual Studio 2010\Projects\Day6Task\Day6Task\obj\x86\Release\Day6Task.Form1.resources
+C:\Users\309919\Documents\Visual Studio 2010\Projects\Day6Task\Day6Task\obj\x86\Release\InventoryApp.Properties.Resources.resources
+C:\Users\309919\Documents\Visual Studio 2010\Projects\Day6Task\Day6Task\obj\x86\Release\Day6Task.csproj.GenerateResource.Cache
+C:\Users\309919\Documents\Visual Studio 2010\Projects\Day6Task\Day6Task\obj\x86\Release\InventoryApp.exe
+C:\Users\309919\Documents\Visual Studio 2010\Projects\Day6Task\Day6Task\bin\Release\InventoryApp.exe
+C:\Users\309919\Documents\Visual Studio 2010\Projects\Day6Task\Day6Task\bin\Release\InventoryApp.pdb
+C:\Users\309919\Documents\Visual Studio 2010\Projects\Day6Task\Day6Task\obj\x86\Release\InventoryApp.pdb
+C:\Users\309919\Documents\Visual Studio 2010\Projects\Day6Task\Day6Task\obj\x86\Release\Day6Task.csprojResolveAssemblyReference.cache
